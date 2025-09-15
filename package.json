@@ -1,0 +1,24 @@
+{
+  "name": "bot-wars",
+  "version": "1.0.0",
+  "description": "Un bot WhatsApp utilisant la bibliothèque Baileys",
+  "main": "bo.js",
+  "scripts": {
+    "start": "node bo.js",
+    "dev": "node bo.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "automation",
+    "termux"
+  ],
+  "author": "rebelle12",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^8.15.0"
+  }
+}
